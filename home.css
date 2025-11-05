@@ -1,0 +1,131 @@
+body {
+  font-family: 'Cinzel', serif;
+  margin: 0;
+  padding: 0;
+  background-color: #e7efe5;
+  color: #333;
+}
+
+header {
+  background-color: #456f5a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+}
+
+.logo {
+  color: #fff;
+  font-size: 24px;
+  text-decoration: none;
+}
+
+.navbar a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.home {
+  background-image: url('skillsync.jpg');
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding: 100px 20px;
+  color: #fff;
+}
+
+.home .content h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.home .content h3 {
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+.about {
+  padding: 4rem 0;
+  background-color: var(--green); 
+  background-image: url('images/bakcground.png'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: var(--white);
+}
+
+.about .sub-heading {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.about .description {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.about .description blockquote {
+  font-size: 20px;
+  margin-top: 20px;
+  font-style: italic;
+}
+
+.actions {
+  margin-top: 30px;
+}
+
+.actions .action-button {
+  background-color: #78997d;
+  color: #fff;
+  padding: 15px 30px;
+  margin: 0 10px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 18px;
+  display: inline-block;
+}
+
+.actions .action-button:hover {
+  background-color: #56775a;
+}
+
+footer {
+  background-color: #456f5a;
+  color: #fff;
+  text-align: center;
+  padding: 20px 50px;
+}
+
+footer .contact-info, footer .newsletter, footer .social-icons {
+  margin-bottom: 20px;
+}
+
+.newsletter input {
+  padding: 10px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+.newsletter button {
+  padding: 10px 20px;
+  background-color: #78997d;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.social-icons a {
+  margin: 0 10px;
+  display: inline-block;
+}
+
+.social-icons img {
+  width: 24px;
+  height: 24px;
+}
